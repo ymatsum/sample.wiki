@@ -1,12 +1,12 @@
 ## Github flow sample
 
-1. git cloneする  
+1 git cloneする  
 **Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。 
   ```
   # git clone tnumata3632/RakuTabi
   ```  
 
-2. 機能を追加するトピックブランチを作成しチェックアウトする  
+2 機能を追加するトピックブランチを作成しチェックアウトする  
 masterから新しいブランチを作成する。 
 ブランチ名は`<開発機能>_<issue番号>`とする
   ```
@@ -14,23 +14,23 @@ masterから新しいブランチを作成する。
 # git checkout toppage_#2
 ```  
 
-1. トピックブランチでコードを書く  
+1 トピックブランチでコードを書く  
 masterブランチを更新しないように、作業前には`git branch -vv` でどのブランチをチェックアウトしているか必ず確認しましょう。
 
-1. 追加・修正したソースをコミット 
+1 追加・修正したソースをコミット 
 **コミットメッセージにissue番号を必ず含める** 
   ```
 # git add .  
 # git commit -m 'Add #2'
 ```
 
-1. Githubにトピックブランチをpush  
+1 Githubにトピックブランチをpush  
 **masterをpushしないように気をつける**。
   ```
 # git push -u origin toppage_#2
 ```  
 
-1. Pull Request前に最新の状態を取得しマージできるか確認する  
+1 Pull Request前に最新の状態を取得しマージできるか確認する  
 masterに移動してpullし最新の状態を取得。更新があった場合は、ブランチに戻ってmasterをマージする。
 
   ```
@@ -46,12 +46,12 @@ masterに移動してpullし最新の状態を取得。更新があった場合�
 ```  
 merge後、commitとpushを行う。  
 
-1. Pull Request前にローカルで稼働確認とテストが実行できることを確認する  
+1 Pull Request前にローカルで稼働確認とテストが実行できることを確認する  
   ```
 # rake test
 ``` 
 
-1. Pull Requestを行う  
+1 Pull Requestを行う  
 メッセージは**日本語**でわかり易く書く
   ```
 git pull-request -m 'xx機能を追加'
