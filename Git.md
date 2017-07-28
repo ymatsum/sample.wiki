@@ -3,8 +3,8 @@
 1. git cloneする  
 **Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。 
   ```
-# git clone tnumata3632/RakuTabi
-```  
+  # git clone tnumata3632/RakuTabi
+  ```  
 
 2. 機能を追加するトピックブランチを作成しチェックアウトする  
 masterから新しいブランチを作成する。 
