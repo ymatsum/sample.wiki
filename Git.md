@@ -1,6 +1,7 @@
 ## Github flow sample
 
-1. git cloneする  
+1. git cloneする
+
 **Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。 
 ```
 # git clone tnumata3632/RakuTabi
