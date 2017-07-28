@@ -1,3 +1,66 @@
+## Github flow sample
+
+1. git cloneする  
+**Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。 
+  ```
+# git clone tnumata3632/RakuTabi
+```  
+
+2. 機能を追加するトピックブランチを作成しチェックアウトする  
+masterから新しいブランチを作成する。 
+ブランチ名は`<開発機能>_<issue番号>`とする
+  ```
+# git branch toppage_#2
+# git checkout toppage_#2
+```  
+
+1. トピックブランチでコードを書く  
+masterブランチを更新しないように、作業前には`git branch -vv` でどのブランチをチェックアウトしているか必ず確認しましょう。
+
+1. 追加・修正したソースをコミット 
+**コミットメッセージにissue番号を必ず含める** 
+  ```
+# git add .  
+# git commit -m 'Add #2'
+```
+
+1. Githubにトピックブランチをpush  
+**masterをpushしないように気をつける**。
+  ```
+# git push -u origin toppage_#2
+```  
+
+1. Pull Request前に最新の状態を取得しマージできるか確認する  
+masterに移動してpullし最新の状態を取得。更新があった場合は、ブランチに戻ってmasterをマージする。
+
+  ```
+# git checkout master
+# git pull
+ 
+# git checkout toppage_#2
+# git merge master
+```
+コンフリクトが発生した場合は、該当のファイルを編集してコンフリクトを解消するか、merge取り消し（下記コマンド）を行う。**※merge取り消しは根本的な解決とはならないので、コンフリクトが発生して解消出来ない場合はchatworkで相談すること**。
+  ```
+# git reset --hard ORIG_HEAD
+```  
+merge後、commitとpushを行う。  
+
+1. Pull Request前にローカルで稼働確認とテストが実行できることを確認する  
+  ```
+# rake test
+``` 
+
+1. Pull Requestを行う  
+メッセージは**日本語**でわかり易く書く
+  ```
+git pull-request -m 'xx機能を追加'
+```
+※ Pull Request後にソースを修正する場合は、対象のブランチでコミットしpushすればPull Requestに反映される
+
+
+## Tips
+
 ### gitコマンドのエイリアスの設定
   ```
 $ git config --global alias.co checkout
