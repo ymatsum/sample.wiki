@@ -2,17 +2,16 @@
 
 1. git cloneする  
 **Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。  
-```
-# git clone tnumata3632/RakuTabi
+``` 
+# git clone tnumata3632/RakuTabi 
 ```  
-
 
 1. 機能を追加するトピックブランチを作成しチェックアウトする  
 masterから新しいブランチを作成する。 
-ブランチ名は`<開発機能>_<issue番号>`とする
-  ```
-# git branch toppage_#2
-# git checkout toppage_#2
+ブランチ名は`<開発機能>_<issue番号>`とする  
+```  
+# git branch toppage_#2  
+# git checkout toppage_#2   
 ```  
 
 1 トピックブランチでコードを書く  
