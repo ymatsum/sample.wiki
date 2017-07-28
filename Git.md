@@ -1,12 +1,12 @@
 ## Github flow sample
 
-1 git cloneする  
+1. git cloneする  
 **Forkしない**。Forkしてしまうとリモートリポジトリ(origin)にPushできないもよう。 
-  ```
-  # git clone tnumata3632/RakuTabi
-  ```  
+```
+# git clone tnumata3632/RakuTabi
+```  
 
-2 機能を追加するトピックブランチを作成しチェックアウトする  
+1. 機能を追加するトピックブランチを作成しチェックアウトする  
 masterから新しいブランチを作成する。 
 ブランチ名は`<開発機能>_<issue番号>`とする
   ```
